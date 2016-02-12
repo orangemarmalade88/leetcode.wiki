@@ -1,1 +1,1 @@
-Welcome to the leetcode wiki!
+[Consistent Hashing](https://github.com/orangemarmalade88/leetcode/wiki/Consistent-Hashing)
