@@ -24,4 +24,4 @@ Node.
 当不同节点负载能力不同时，也可以给能力强的节点赋予更多虚拟节点。
 
 # 关于 Hash function 本身
-需要一个Uniform hash function which 
+需要一个Uniform hash function which maps the key uniformly to the hash space. For example: MD5
