@@ -2,7 +2,7 @@ Consistent Hashing
 
 # 概论
 
-Consistent Hashing 最大特点是不但要对key进行Hash计算，同时也要对存储服务器也进行Hash计算。当server数从N 增加到 N+1 时，所需要迁移的数据达到理论最小值 1/N+1。
+Consistent Hashing 最大特点是不但要对key进行Hash计算，同时也要对存储服务器也进行Hash计算。当server数从N 增加到 N+1 时，所需要迁移的数据达到理论最小值 1/N+1。(Idea behind: Make adjacent entries map to the same node)
 
 # 对比传统 Hashing
 
